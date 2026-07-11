@@ -1,0 +1,13 @@
+ 1265  git status
+ 1266  git add script.sh
+ 1267  git status
+ 1268  git commit -m "added testing file"
+ 1269  git status
+ 1270  ls
+ 1271  rm script.sh
+ 1272  lls
+ 1273  ls
+ 1274  git status
+ 1275  git restore script.sh
+ 1276  ls
+ 1277  ./script.sh
