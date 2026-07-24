@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio for a Cloud and DevOps Engineer specializing in reliable cloud platforms, automation, CI/CD, and observability."
+    />
+    <title>Your Name | Cloud & DevOps Engineer</title>
+    <script>
+      document.documentElement.classList.add("js-enabled");
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Go to home">
+        <span class="brand-mark" aria-hidden="true">YN</span>
+        <span>Your Name</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <button class="nav-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <button class="theme-toggle icon-button" type="button" aria-label="Switch color theme">
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+    </header>
+
+    <main>
+      <!-- Replace placeholder text, links, and metrics with your real details before publishing. -->
+      <section id="home" class="hero" aria-label="Landing hero">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+
+        <div class="hero-content reveal">
+          <p class="eyebrow">Cloud & DevOps Engineer</p>
+          <h1>Building reliable cloud platforms that ship faster and fail smarter.</h1>
+          <p class="hero-copy">
+            I design, automate, and operate production-ready infrastructure across cloud, Kubernetes,
+            CI/CD, security, and observability. Replace this intro with your strongest personal pitch.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button secondary" href="#contact">Contact Me</a>
+          </div>
+
+          <dl class="hero-stats" aria-label="Professional highlights">
+            <div>
+              <dt>99.9%</dt>
+              <dd>Reliability focus</dd>
+            </div>
+            <div>
+              <dt>40%</dt>
+              <dd>Deployment time saved</dd>
+            </div>
+            <div>
+              <dt>24/7</dt>
+              <dd>Operations mindset</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section id="about" class="section about-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About</p>
+          <h2>Engineer, automator, and calm incident responder.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>
+              I am a Cloud and DevOps Engineer focused on building scalable, secure, and observable
+              systems. My work connects infrastructure strategy with hands-on delivery: Terraform
+              modules, Kubernetes platforms, release pipelines, monitoring, cost optimization, and
+              operational runbooks.
+            </p>
+            <p>
+              Customize this section with your story, industries you have worked in, cloud providers
+              you know best, and the kind of roles or projects you are currently targeting.
+            </p>
+          </div>
+
+          <aside class="profile-panel reveal" aria-label="Profile details">
+            <div class="profile-avatar" aria-hidden="true">YN</div>
+            <div>
+              <h3>Your Name</h3>
+              <p>Cloud & DevOps Engineer</p>
+            </div>
+            <ul class="profile-list">
+              <li><span>Location</span><strong>Your City, Country</strong></li>
+              <li><span>Email</span><strong>you@example.com</strong></li>
+              <li><span>Available for</span><strong>Cloud, DevOps, SRE roles</strong></li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section id="skills" class="section muted-band">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>Tools and practices for dependable delivery.</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3>Cloud Platforms</h3>
+            <p>AWS, Azure, GCP, VPC/VNet design, IAM, compute, storage, load balancing, cost controls.</p>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Infrastructure as Code</h3>
+            <p>Terraform, CloudFormation, Bicep, reusable modules, policy checks, drift management.</p>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Containers & Kubernetes</h3>
+            <p>Docker, Kubernetes, Helm, ingress, autoscaling, secrets, service mesh basics.</p>
+          </article>
+          <article class="skill-card reveal">
+            <h3>CI/CD Automation</h3>
+            <p>GitHub Actions, GitLab CI, Jenkins, deployment gates, release workflows, rollback plans.</p>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Observability</h3>
+            <p>Prometheus, Grafana, ELK/OpenSearch, alerts, SLOs, incident dashboards, log pipelines.</p>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Scripting & Systems</h3>
+            <p>Linux, Bash, Python, PowerShell, networking, security hardening, operational docs.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Each project card is intentionally short: problem, approach, tools, and link. -->
+      <section id="projects" class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work you can tailor to your real experience.</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-kicker">Terraform | AWS | Security</div>
+            <h3>Cloud Landing Zone Automation</h3>
+            <p>
+              Built a reusable cloud foundation with account structure, networking, IAM guardrails,
+              logging, and deployment pipelines.
+            </p>
+            <ul class="tag-list">
+              <li>Terraform</li>
+              <li>AWS Organizations</li>
+              <li>IAM</li>
+            </ul>
+            <a href="#" aria-label="Add link for Cloud Landing Zone Automation">Add project link</a>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-kicker">Kubernetes | Helm | GitOps</div>
+            <h3>Production Kubernetes Platform</h3>
+            <p>
+              Created a container platform with automated deployments, ingress, autoscaling,
+              observability, and environment promotion.
+            </p>
+            <ul class="tag-list">
+              <li>Kubernetes</li>
+              <li>Helm</li>
+              <li>Argo CD</li>
+            </ul>
+            <a href="#" aria-label="Add link for Production Kubernetes Platform">Add project link</a>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-kicker">Monitoring | SRE | Automation</div>
+            <h3>Observability and Incident Response Stack</h3>
+            <p>
+              Implemented metrics, logs, alert routing, and runbooks to shorten investigation time and
+              make production health easier to understand.
+            </p>
+            <ul class="tag-list">
+              <li>Prometheus</li>
+              <li>Grafana</li>
+              <li>OpenSearch</li>
+            </ul>
+            <a href="#" aria-label="Add link for Observability and Incident Response Stack">Add project link</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section muted-band">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Experience & Education</p>
+          <h2>Your path, framed around impact.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span class="timeline-date">2024 - Present</span>
+            <div>
+              <h3>Cloud & DevOps Engineer | Company Name</h3>
+              <p>
+                Managed cloud infrastructure, automated deployments, improved monitoring, and supported
+                production releases. Add your metrics and business impact here.
+              </p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-date">2022 - 2024</span>
+            <div>
+              <h3>Systems / DevOps Associate | Company Name</h3>
+              <p>
+                Supported Linux systems, CI/CD jobs, cloud migrations, scripting, and operational
+                documentation for engineering teams.
+              </p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-date">2018 - 2022</span>
+            <div>
+              <h3>Degree / Diploma | Institution Name</h3>
+              <p>
+                Add your degree, coursework, capstone projects, academic achievements, or training
+                programs relevant to cloud engineering.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="certifications" class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Certifications</p>
+          <h2>Credentials that support your cloud story.</h2>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card reveal">
+            <span>AWS</span>
+            <h3>AWS Certified Solutions Architect</h3>
+            <p>Replace with your actual certification name, date, and credential URL.</p>
+          </article>
+          <article class="cert-card reveal">
+            <span>Azure</span>
+            <h3>Microsoft Azure Administrator</h3>
+            <p>Use this slot for Azure, security, networking, or platform certifications.</p>
+          </article>
+          <article class="cert-card reveal">
+            <span>Kubernetes</span>
+            <h3>Certified Kubernetes Administrator</h3>
+            <p>Add Kubernetes, Terraform, Linux, or DevOps-focused credentials here.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Ready to build something reliable?</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-copy reveal">
+            <p>
+              Use this section to link recruiters, hiring managers, or collaborators to the channels
+              where you want to be reached.
+            </p>
+            <div class="contact-actions">
+              <a class="button primary" href="mailto:you@example.com">Email Me</a>
+              <a class="button secondary" href="#" aria-label="Add your resume link">Resume</a>
+            </div>
+          </div>
+
+          <ul class="contact-list reveal" aria-label="Contact links">
+            <li><span>Email</span><a href="mailto:you@example.com">you@example.com</a></li>
+            <li><span>LinkedIn</span><a href="#">linkedin.com/in/your-profile</a></li>
+            <li><span>GitHub</span><a href="#">github.com/your-username</a></li>
+            <li><span>Portfolio</span><a href="#">yourdomain.com</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Designed for <strong>Your Name</strong>. Update placeholders before publishing.</p>
+      <a href="#home">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
