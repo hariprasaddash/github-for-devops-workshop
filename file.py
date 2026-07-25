@@ -1,2 +1,1 @@
-desc ()
-jjdkd
+print("hello")
